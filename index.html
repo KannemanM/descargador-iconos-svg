@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Descargador de iconos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <h1>Descargador de iconos</h1>
+  <div class="container">
+    <div class="column">
+      <label for="svgInput"><strong>Código SVG</strong></label>
+      <textarea id="svgInput" placeholder="Pega aquí tu código SVG..."></textarea>
+    </div>
+
+    <div class="column center-column">
+      <label for="fileName"><strong>Nombre del archivo</strong></label>
+      <input type="text" id="fileName" placeholder="nombre-del-icono" />
+    </div>
+
+    <div class="column">
+      <div class="preview" id="preview">
+        Vista previa
+      </div>
+      <button id="downloadBtn">Descargar</button>
+    </div>
+  </div>
+
+
+  <footer class="footer">
+  <p>Hecho con 💻 por Martin Kanneman</p>
+</footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
